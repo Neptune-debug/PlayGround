@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BLACKCELL 5V5</title><link rel="stylesheet" href="src/style.css"></head><body>
+<canvas id="game"></canvas>
+<div id="hud">
+  <div class="top"><div class="team cyan"><span>VANGUARD</span><b id="blueScore">0</b></div><div class="mode"><b id="timer">05:00</b><small>BLACKOUT CONTROL</small></div><div class="team red"><b id="redScore">0</b><span>SPECTRA</span></div></div>
+  <div id="objective"><i></i><span id="objText">SÉCURISER L'OBJECTIF</span></div>
+  <div id="crosshair"><em></em><i></i></div>
+  <div id="hit"></div>
+  <div id="bottom"><div class="ammo"><b id="ammo">24</b><span>/ 144</span><small>VX-9</small></div><div class="health"><span>HP</span><b id="hp">100</b><div><i id="hpBar"></i></div></div></div>
+  <div id="minimap"><canvas id="map" width="190" height="190"></canvas><span>CARTE TACTIQUE</span></div>
+  <div id="roleTag"><span>Joueur actif</span><b>ASSAUT</b></div>
+  <div id="feed"></div>
+  <div id="splash"><div class="brand">BLACK<span>CELL</span></div><h1>OPÉRATION NOCTURNE</h1><p>Patrouille urbaine • 5 contre 5 • Vision limitée</p><div class="roles"><div><strong>01</strong><span>ASSAUT</span></div><div><strong>02</strong><span>FANTÔME</span></div><div><strong>03</strong><span>ÉCLAIREUR</span></div></div><button id="start">ENTRER EN JEU</button><small>WASD · SOURIS · CLIC · SHIFT · R · ESPACE</small></div>
+  <div id="spectrePanel"><b>SPECTRE TACTIQUE</b><span>Surveillance hors-jeu de l'équipe</span></div>
+</div>
+<script type="module" src="src/game.js"></script>
+</body></html>
